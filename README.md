@@ -1,107 +1,139 @@
 
-<h1 align="center">Cheikh Babacar GOUDIABY</h1>
+<!-- PROFILE HEADER -->
 
-<h3 align="center">Software Developer · Backend Engineering · API Integration</h3>
+<div align="center">
 
-<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E3A5F&height=180&section=header&text=Cheikh%20Babacar%20GOUDIABY&fontSize=35&fontColor=FFFFFF&fontAlignY=45&desc=Software%20Developer%20%7C%20Backend%20%26%20API%20Engineering&descSize=15&descAlignY=68&descColor=CBD5E1" width="100%" />
+
+<p>
   <a href="https://github.com/cbag1">
-    <img src="https://img.shields.io/badge/GitHub-cbag1-181717?style=flat-square&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-cbag1-0F172A?style=flat-square&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/cheikh-babacar-goudiaby">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
   </a>
   <a href="https://x.com/_cbag">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x" alt="X" />
+    <img src="https://img.shields.io/badge/X-Follow-111827?style=flat-square&logo=x" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cbag1&label=PROFILE+VIEWS&color=64748b&style=flat-square" alt="Profile views" />
-</p>
+</div>
 
 ---
 
-## About
+## Profile
 
-Software Developer based in Senegal, focused on building backend systems, web applications and reliable API integrations.
+I'm a Software Developer based in **Senegal**, focused on backend engineering, web application development and API integration.
 
-I enjoy understanding how systems work, designing practical solutions and connecting services to solve real-world problems.
+I enjoy building reliable software solutions, connecting systems and solving real-world technical challenges. My experience spans backend services, third-party integrations and full-stack application development.
 
-My experience includes working with PHP ecosystems, developing REST APIs, integrating third-party platforms and contributing to full-stack applications.
-
-- **Primary focus:** Backend development and API integration
-- **Main technologies:** PHP, Symfony, Laravel
-- **Frontend:** JavaScript, React and modern web technologies
-- **Mobile:** React Native, Ionic and Flutter
-- **Currently exploring:** Software architecture, cloud technologies and AI
+**Areas of focus**
+- Backend development with PHP, Symfony and Laravel.
+- REST API development and third-party integrations.
+- Transaction processing and business workflows.
+- Software architecture, testing and clean code.
+- Exploring Artificial Intelligence, Cloud and DevOps.
 
 ---
 
 ## Technical Skills
 
-**Backend & Frameworks**
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,symfony,laravel,java,spring" alt="Backend technologies" />
+<img src="https://skillicons.dev/icons?i=php,symfony,laravel" />
 </p>
+
+**Databases**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis" />
+</p>
+
+</td>
+<td width="50%" valign="top">
 
 **Frontend & Mobile**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,angular,html,css,bootstrap,flutter" alt="Frontend and mobile technologies" />
+<img src="https://skillicons.dev/icons?i=javascript,typescript,react,angular,html,css,bootstrap,flutter" />
 </p>
 
-**Databases & Infrastructure**
+**Tools & Infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,github,bash" alt="Databases and infrastructure" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode,postman" />
 </p>
 
-**Development Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman" alt="Development tools" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## What I Work On
+## Engineering Focus
 
-| Domain | Technologies & Focus |
-|:--|:--|
-| Backend Engineering | PHP, Symfony, Laravel |
-| API Development | REST APIs, authentication, integrations |
-| System Integration | Third-party services, payment and remittance APIs |
-| Frontend Development | JavaScript, React, TypeScript |
-| Mobile Development | React Native, Ionic, Flutter |
-| Databases | MySQL, PostgreSQL |
-| Engineering Practices | Clean code, testing, software architecture |
+- **Backend Engineering:** Building maintainable applications and backend services.
+- **API Integration:** Connecting applications with external platforms and services.
+- **System Reliability:** Handling validation, errors and transaction workflows.
+- **Full Stack Development:** Building web and mobile application features.
+- **Continuous Learning:** Improving software design, architecture and engineering practices.
 
 ---
 
 ## GitHub Overview
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cbag1&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cbag1&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=cbag1&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=cbag1&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cbag1&layout=compact&hide_border=true&theme=transparent" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=cbag1&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+## Beyond Code
+
+Beyond software development, I'm interested in:
+
+- Artificial Intelligence and emerging technologies.
+- African innovation and technology ecosystems.
+- Software engineering principles and best practices.
+- Knowledge sharing and continuous improvement.
 
 ---
 
 ## Let's Connect
 
-I'm always interested in connecting with developers, exchanging ideas and collaborating on meaningful software projects.
+I'm always open to meaningful conversations, sharing knowledge and collaborating on interesting software projects.
 
-<p align="center">
-  <a href="https://github.com/cbag1">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/cheikh-babacar-goudiaby">LinkedIn</a> ·
-  <a href="https://x.com/_cbag">X / Twitter</a>
-</p>
+<div align="center">
 
-<p align="center">
-  <sub>Building, learning and improving — one project at a time.</sub>
-</p>
+<a href="https://github.com/cbag1">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/cheikh-babacar-goudiaby">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/_cbag">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=cbag1&label=PROFILE+VIEWS&color=64748b&style=flat-square" />
+
+<br /><br />
+
+<sub>Designed with purpose. Built with curiosity. Improved through practice.</sub>
+
+</div>
