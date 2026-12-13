@@ -1,65 +1,106 @@
+# Hey there, I'm Cheikh Babacar GOUDIABY 👋
 
-## 🚀 À propos de moi
+### Full Stack Developer | Backend Engineering | API Integration
 
-<div align="center">
-	<h1>👋 Salut — je suis <strong>cbag</strong></h1>
-	<p>
-		<a href="https://github.com/cbag1"><img alt="GitHub followers" src="https://img.shields.io/github/followers/cbag1?style=social"></a>
-		<a href="https://github.com/cbag1/cbag1"><img alt="GitHub stars" src="https://img.shields.io/github/stars/cbag1/cbag1?style=social"></a>
-		<img alt="License" src="https://img.shields.io/badge/license-MIT-green.svg">
-	</p>
-	<p style="max-width:700px;">Bienvenue sur mon portfolio : mes projets, expérimentations et notes techniques.</p>
-</div>
----
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;PHP+%7C+Symfony+%7C+Laravel;Building+APIs+%26+Software+Solutions;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;PHP+%7C+Symfony+%7C+Laravel;Building+APIs+%26+Software+Solutions;Always+Learning%2C+Always+Building)" alt="Typing SVG" /> \</p>
 
-## Table des matières
-- **À propos**
-- **Compétences**
-- **Projets en vedette**
-- **Installation & utilisation**
-- **Contribuer**
-- **Contact**
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=cbag1&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=cbag1\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />   \<img src="[https://img.shields.io/github/followers/cbag1?label=Followers&style=social](https://img.shields.io/github/followers/cbag1?label=Followers\&style=social)" alt="GitHub followers" /> \</p>
 
 ---
 
-## 💡 À propos
+## 🚀 About Me
 
-Développeur web focalisé sur des applications modernes, maintenables et performantes. Tech stack : `Angular`, `TypeScript`, `JavaScript`, `Python`.
+I'm a software developer from **Senegal 🇸🇳**, passionate about building useful, scalable and maintainable software solutions.
 
-## 🧰 Compétences
+My main focus is backend development, API integration and full-stack application development.
 
-- Frontend : Angular, HTML, CSS
-- Langages : TypeScript, JavaScript, Python
-- Outils : Git, GitHub, VS Code
+I enjoy understanding how things work under the hood, solving complex problems and continuously improving my engineering skills.
 
-## 🚩 Projets en vedette
-
-> Remplace les placeholders ci‑dessous par des liens vers tes projets ou démos.
-
-- **Projet A** — Petite description (Tech : Angular, TypeScript). [Dépôt](#) • [Démo](#)
-- **Projet B** — Petite description (Tech : Python). [Dépôt](#) • [Démo](#)
-
-## 🚀 Installation & utilisation
-
-Instructions générales : clone, installe, et lance selon le sous‑projet.
-
-```bash
-git clone https://github.com/cbag1/cbag1.git
-cd cbag1
-# Suivre les README spécifiques aux dossiers de projet
-```
-
-## 🛠️ Contribuer
-
-- Crée une branche `feat/<description>` ou `fix/<description>`.
-- Ajoute des tests et respecte le formatage du projet.
-- Ouvre une Pull Request claire décrivant le changement.
-
-## 📬 Contact
-
-- GitHub : https://github.com/cbag1
-- Email : (à ajouter si souhaité)
+- 💻 Focused on **Backend & Full Stack Development**
+- 🔗 Experienced in **REST APIs and third-party integrations**
+- ⚙️ Working with **PHP, Symfony and Laravel**
+- 📱 Interested in Web & Mobile Development
+- 🤖 Exploring Artificial Intelligence and modern software engineering
+- 🌱 Always learning, experimenting and building.
 
 ---
 
-Si tu veux, j'ajoute : badges CI, un `CONTRIBUTING.md` ou un template de page projet. Dis‑moi ce que tu préfères.
+## 🛠️ Technologies & Tools
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,symfony,laravel,java,spring,mysql,postgres,redis](https://skillicons.dev/icons?i=php,symfony,laravel,java,spring,mysql,postgres,redis)" />
+\</p>
+
+### Frontend & Mobile
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,react,angular,html,css,bootstrap,flutter](https://skillicons.dev/icons?i=js,ts,react,angular,html,css,bootstrap,flutter)" />
+\</p>
+
+### Tools & Environment
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,bash](https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,bash)" />
+\</p>
+
+---
+
+## 💡 What I Work On
+
+- **Backend Engineering:** Building structured, maintainable and reliable applications.
+- **API Integration:** Connecting applications and third-party services through REST APIs.
+- **Web Development:** Developing responsive and user-friendly web applications.
+- **Mobile Development:** Exploring cross-platform mobile solutions.
+- **Software Architecture:** Improving code quality, testing, maintainability and application design.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=cbag1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=cbag1\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=cbag1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=cbag1\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=cbag1&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=cbag1\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=cbag1&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=cbag1\&theme=tokyo-night\&hide_border=true)" alt="Contribution Graph" />
+\</p>
+
+---
+
+## 🌍 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/cbag1](https://github.com/cbag1)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/cheikh-babacar-goudiaby](https://www.linkedin.com/in/cheikh-babacar-goudiaby)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://x.com/\_cbag](https://x.com/_cbag)">
+&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://cbag1.github.io/portfolio](https://cbag1.github.io/portfolio)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Great software is built one thoughtful line of code at a time."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Feel free to explore my repositories and connect with me!
+\</p>
