@@ -1,106 +1,107 @@
 
-<h1 align="center">Hi 👋, I'm Cheikh Babacar GOUDIABY</h1>
+<h1 align="center">Cheikh Babacar GOUDIABY</h1>
 
-<h3 align="center">Full Stack Developer | Backend Engineer | API Integration</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;PHP+%7C+Symfony+%7C+Laravel;Building+APIs+%26+Software+Solutions;Always+Learning+%26+Building" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cbag1&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/cbag1?label=Followers&style=social" alt="GitHub followers" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Full Stack Developer from **Senegal 🇸🇳**, passionate about software engineering, backend development and API integration.
-
-I enjoy designing and building reliable applications, connecting systems through APIs, and solving real-world technical challenges.
-
-- 🔭 Working on backend and full-stack applications.
-- ⚙️ Focused on PHP, Symfony and Laravel.
-- 🔗 Interested in API development and third-party integrations.
-- 🌱 Currently improving my software architecture and engineering skills.
-- 🤖 Exploring Artificial Intelligence and modern technologies.
-- 🎯 Always looking to learn, build and improve.
-
----
-
-## 🛠️ Tech Stack
-
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=php,symfony,laravel,java,spring,mysql,postgres,redis" alt="Backend technologies" />
-</p>
-
-### Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,angular,html,css,bootstrap,flutter" alt="Frontend technologies" />
-</p>
-
-### Tools & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,bash" alt="Development tools" />
-</p>
-
----
-
-## 💼 Areas of Interest
-
-| Area | Focus |
-|---|---|
-| Backend Engineering | PHP, Symfony, Laravel |
-| API Integration | REST APIs, third-party services |
-| Frontend Development | React, JavaScript, TypeScript |
-| Mobile Development | React Native, Flutter |
-| Database | MySQL, PostgreSQL |
-| Software Engineering | Architecture, testing, clean code |
-| Emerging Technologies | AI, Cloud & DevOps |
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=cbag1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cbag1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=cbag1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📈 Contribution Activity
-
-[![Contribution Graph](https://gitshine.com/graph?username=cbag1&theme=tokyo-night&hide_border=true)](https://github.com/cbag1)
-
----
-
-## 🤝 Connect With Me
+<h3 align="center">Software Developer · Backend Engineering · API Integration</h3>
 
 <p align="center">
   <a href="https://github.com/cbag1">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-cbag1-181717?style=flat-square&logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/cheikh-babacar-goudiaby">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="https://x.com/_cbag">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x" alt="X" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=cbag1&label=PROFILE+VIEWS&color=64748b&style=flat-square" alt="Profile views" />
 </p>
 
 ---
 
+## About
+
+Software Developer based in Senegal, focused on building backend systems, web applications and reliable API integrations.
+
+I enjoy understanding how systems work, designing practical solutions and connecting services to solve real-world problems.
+
+My experience includes working with PHP ecosystems, developing REST APIs, integrating third-party platforms and contributing to full-stack applications.
+
+- **Primary focus:** Backend development and API integration
+- **Main technologies:** PHP, Symfony, Laravel
+- **Frontend:** JavaScript, React and modern web technologies
+- **Mobile:** React Native, Ionic and Flutter
+- **Currently exploring:** Software architecture, cloud technologies and AI
+
+---
+
+## Technical Skills
+
+**Backend & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,symfony,laravel,java,spring" alt="Backend technologies" />
+</p>
+
+**Frontend & Mobile**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,angular,html,css,bootstrap,flutter" alt="Frontend and mobile technologies" />
+</p>
+
+**Databases & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,github,bash" alt="Databases and infrastructure" />
+</p>
+
+**Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,postman" alt="Development tools" />
+</p>
+
+---
+
+## What I Work On
+
+| Domain | Technologies & Focus |
+|:--|:--|
+| Backend Engineering | PHP, Symfony, Laravel |
+| API Development | REST APIs, authentication, integrations |
+| System Integration | Third-party services, payment and remittance APIs |
+| Frontend Development | JavaScript, React, TypeScript |
+| Mobile Development | React Native, Ionic, Flutter |
+| Databases | MySQL, PostgreSQL |
+| Engineering Practices | Clean code, testing, software architecture |
+
+---
+
+## GitHub Overview
+
 <p align="center">
-  <i>"Great software is built one thoughtful line of code at a time."</i>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cbag1&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cbag1&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  <img src="https://streak-stats.demolab.com?user=cbag1&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## Let's Connect
+
+I'm always interested in connecting with developers, exchanging ideas and collaborating on meaningful software projects.
+
+<p align="center">
+  <a href="https://github.com/cbag1">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/cheikh-babacar-goudiaby">LinkedIn</a> ·
+  <a href="https://x.com/_cbag">X / Twitter</a>
+</p>
+
+<p align="center">
+  <sub>Building, learning and improving — one project at a time.</sub>
 </p>
