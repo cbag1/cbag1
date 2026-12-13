@@ -75,12 +75,6 @@ I enjoy designing and building reliable applications, connecting systems through
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cbag1&theme=tokyo-night&hide_border=true" alt="Contribution Activity" />
-</p>
-
 ### 📈 Contribution Activity
 
 [![Contribution Graph](https://gitshine.com/graph?username=cbag1&theme=tokyo-night&hide_border=true)](https://github.com/cbag1)
