@@ -1,19 +1,19 @@
 
-<!-- PROFILE HEADER -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E3A5F&height=180&section=header&text=Cheikh%20Babacar%20GOUDIABY&fontSize=35&fontColor=FFFFFF&fontAlignY=45&desc=Software%20Developer%20%7C%20Backend%20%26%20API%20Engineering&descSize=15&descAlignY=68&descColor=CBD5E1" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=60&lines=CHEIKH+BABACAR+GOUDIABY" alt="Cheikh Babacar GOUDIABY" />
+
+### Software Developer · Backend & API Engineering
 
 <p>
   <a href="https://github.com/cbag1">
-    <img src="https://img.shields.io/badge/GitHub-cbag1-0F172A?style=flat-square&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-cbag1-181717?style=flat-square&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/cheikh-babacar-goudiaby">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
   </a>
   <a href="https://x.com/_cbag">
-    <img src="https://img.shields.io/badge/X-Follow-111827?style=flat-square&logo=x" />
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x" />
   </a>
 </p>
 
